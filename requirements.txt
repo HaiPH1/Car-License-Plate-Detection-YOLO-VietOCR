@@ -1,0 +1,12 @@
+ultralytics
+vietocr
+torch
+torchvision
+
+opencv-python==4.9.0.80
+opencv-python-headless==4.9.0.80
+opencv-contrib-python==4.9.0.80
+
+thinc==8.3.4
+numpy==1.26.4
+pillow==9.5.0

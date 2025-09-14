@@ -1,0 +1,175 @@
+[
+  {
+    "image": "cars1.png",
+    "annotations": [
+      {
+        "bbox": [207,
+            216,
+            317,
+            241],
+        "text": "30V5759"
+      }
+    ]
+  },
+  {
+    "image": "cars2.png",
+    "annotations": [
+      {
+        "bbox": [285,
+            226,
+            377,
+            292],
+        "text": "61A66666"
+      }
+    ]
+  },
+  
+  {
+    "image": "cars4.png",
+    "annotations": [
+      {
+        "bbox": [162,
+            157,
+            297,
+            189],
+        "text": "76A07676"
+      }
+    ]
+  },
+  {
+    "image": "cars5.png",
+    "annotations": [
+      {
+        "bbox": [207,
+            216,
+            317,
+            241],
+        "text": "30V5759"
+      }
+    ]
+  },
+  {
+    "image": "cars6.png",
+    "annotations": [
+      {
+        "bbox": [146, 181, 259, 211],
+        "text": "61A66666"
+      }
+    ]
+  },
+ 
+  {
+    "image": "cars8.png",
+    "annotations": [
+      {
+        "bbox": [215, 217, 288, 243],
+        "text": "18A12345"
+      }
+    ]
+  },
+  {
+    "image": "cars9.png",
+    "annotations": [
+      {
+        "bbox": [215, 217, 288, 243],
+        "text": "35A33333"
+      }
+    ]
+  },
+  {
+    "image": "cars10.png",
+    "annotations": [
+      {
+        "bbox": [258,
+            264,
+            391,
+            295],
+        "text": "51F88988"
+      }
+    ]
+  },
+  {
+    "image": "cars11.png",
+    "annotations": [
+      {
+        "bbox": [365,
+            306,
+            485,
+            340],
+        "text": "43A55555"
+      }
+    ]
+  },
+  {
+    "image": "cars12.png",
+    "annotations": [
+      {
+        "bbox": [251,
+            301,
+            390,
+            333],
+        "text": "51F86688"
+      }
+    ]
+  },
+  {
+    "image": "cars13.png",
+    "annotations": [
+      {
+        "bbox": [219,
+            245,
+            315,
+            286],
+        "text": "51F68888"
+      }
+    ]
+  },
+  {
+    "image": "cars14.png",
+    "annotations": [
+      {
+        "bbox": [236,
+            252,
+            517,
+            317],
+        "text": "51F88838"
+      }
+    ]
+  },
+  {
+    "image": "cars15.png",
+    "annotations": [
+      {
+        "bbox": [261,
+            204,
+            329,
+            257],
+        "text": "30F51315"
+      }
+    ]
+  },
+  {
+    "image": "cars16.png",
+    "annotations": [
+      {
+        "bbox": [348,
+            175,
+            448,
+            234],
+        "text": "30E48588"
+      }
+    ]
+  },
+  {
+    "image": "cars17.png",
+    "annotations": [
+      {
+        "bbox": [103,
+            246,
+            302,
+            389],
+        "text": "80A91999"
+      }
+    ]
+  }
+]
