@@ -11,10 +11,10 @@ import os
 def recognize_license_plate(image_path, save_dir="outputs/crops"):
     img = cv2.imread(image_path)
 
-    # Tạo thư mục nếu chưa có
+    
     os.makedirs(save_dir, exist_ok=True)
 
-    # Detect biển số bằng YOLO
+    
     results = det_model.predict(img, conf=0.25)[0]
 
     texts = []
@@ -22,13 +22,13 @@ def recognize_license_plate(image_path, save_dir="outputs/crops"):
         x1, y1, x2, y2 = map(int, box[:4])
         crop = img[y1:y2, x1:x2]
 
-        # Lưu crop vào folder
+        
         base_name = os.path.splitext(os.path.basename(image_path))[0]
         crop_path = os.path.join(save_dir, f"{base_name}_crop_{i}.jpg")
         cv2.imwrite(crop_path, crop)
 
 
-        # OCR trực tiếp từ crop
+       
         crop_rgb = cv2.cvtColor(crop, cv2.COLOR_BGR2RGB)
         pil_img = Image.fromarray(crop_rgb)
         
